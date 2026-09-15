@@ -31,8 +31,8 @@ The way this works is as follows:
 ## Limited Flexibility
 At the moment, we assume the following set up:
 1. One root name server
-2. One TLD name server for the .local domain
-3. One authoritative name server for the .example.local domain
+2. One TLD name server for the .test domain
+3. One authoritative name server for the .example.test domain
 4. One recursive resolver
 Changing this configuration requires some effort. 
 I included two configurations: one for docker (internal) and one for amazon (external).

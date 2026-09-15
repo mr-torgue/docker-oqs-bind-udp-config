@@ -13,9 +13,9 @@ services:
             - ../docker scripts/set_udp_fragmentation.bash:/set_udp_fragmentation.bash
             - ../docker scripts/update_bind.bash:/update_bind.bash
             - ./named.conf:/named.conf
-            - ./${DB}:/db.local
+            - ./${DB}:/db.test
             - ./data:/tmp/
-            - ./dsset-example.local.:/dsset-example.local.
+            - ./dsset-example.test.:/dsset-example.test.
         ports:
             - "53:53/tcp"
             - "53:53/udp"

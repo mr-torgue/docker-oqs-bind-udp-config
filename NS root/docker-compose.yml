@@ -15,5 +15,5 @@ services:
             - ./named.conf:/named.conf
             - ./${DB}:/db.root
             - ./data:/tmp/
-            - ./dsset-local.:/dsset-local.
+            - ./dsset-test.:/dsset-test.
         network_mode: host

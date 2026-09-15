@@ -15,7 +15,7 @@ services:
             - ./named.conf:/named.conf
             - ./${DB}:/db.root
             - ./data:/tmp/
-            - ./dsset-local.:/dsset-local.
+            - ./dsset-test.:/dsset-test.
         ports:
             - "53:53/tcp"
             - "53:53/udp"
