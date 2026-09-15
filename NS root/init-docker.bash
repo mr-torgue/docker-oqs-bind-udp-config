@@ -18,12 +18,12 @@ rm -rf *.private
 dnssec-keygen -a $ALG -n ZONE .
 dnssec-keygen -a $ALG -n ZONE -f KSK .
 
-# add DS record from local.
-if [[ ! -f /dsset-local. ]]; then
-    echo "Could not find DS record dsset-local.!"
+# add DS record from test.
+if [[ ! -f /dsset-test. ]]; then
+    echo "Could not find DS record dsset-test.!"
     exit 1
 fi
-DSREC=$(cat /dsset-local.)
+DSREC=$(cat /dsset-test.)
 egrep "$(echo -n $DSREC)" "/usr/local/etc/bind/zones/db.root" > /dev/null
 if [[ $? != 0 ]]
 then
@@ -41,5 +41,5 @@ ifconfig
 cat /usr/local/etc/bind/zones/db.root
 cat /usr/local/etc/bind/zones/dsset-.
 sha256sum /usr/local/etc/bind/zones/dsset-.
-sha256sum /dsset-local.
+sha256sum /dsset-test.
 /bin/bash

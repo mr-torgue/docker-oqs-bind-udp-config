@@ -1,0 +1,194 @@
+dev@dev-VirtualBox:~/local/docker-oqs-bind-udp-config/Experiments$ ./experiment1.sh 
+Algorithm is being used: FALCON512
+Fragmentation strategy: TCP
+Delay: 10
+Rate: 50
+
+real	0m0.438s
+user	0m0.007s
+sys	0m0.003s
+Timestamp: Thu Jan 15 11:24:46 AEDT 2026
+Query Time: 427ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test0.example.local
+
+real	0m0.096s
+user	0m0.004s
+sys	0m0.007s
+Timestamp: Thu Jan 15 11:24:46 AEDT 2026
+Query Time: 84ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test1.example.local
+
+real	0m0.089s
+user	0m0.005s
+sys	0m0.005s
+Timestamp: Thu Jan 15 11:24:46 AEDT 2026
+Query Time: 79ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test2.example.local
+
+real	0m0.098s
+user	0m0.006s
+sys	0m0.008s
+Timestamp: Thu Jan 15 11:24:47 AEDT 2026
+Query Time: 78ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test3.example.local
+
+real	0m0.087s
+user	0m0.008s
+sys	0m0.002s
+Timestamp: Thu Jan 15 11:24:47 AEDT 2026
+Query Time: 76ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test4.example.local
+
+real	0m0.094s
+user	0m0.005s
+sys	0m0.004s
+Timestamp: Thu Jan 15 11:24:47 AEDT 2026
+Query Time: 84ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test5.example.local
+
+real	0m0.085s
+user	0m0.006s
+sys	0m0.003s
+Timestamp: Thu Jan 15 11:24:47 AEDT 2026
+Query Time: 75ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test6.example.local
+
+real	0m0.098s
+user	0m0.004s
+sys	0m0.005s
+Timestamp: Thu Jan 15 11:24:47 AEDT 2026
+Query Time: 88ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test7.example.local
+
+real	0m0.086s
+user	0m0.006s
+sys	0m0.004s
+Timestamp: Thu Jan 15 11:24:47 AEDT 2026
+Query Time: 76ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test8.example.local
+
+real	0m0.084s
+user	0m0.006s
+sys	0m0.004s
+Timestamp: Thu Jan 15 11:24:47 AEDT 2026
+Query Time: 75ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test9.example.local
+
+real	0m0.088s
+user	0m0.006s
+sys	0m0.006s
+Timestamp: Thu Jan 15 11:24:47 AEDT 2026
+Query Time: 74ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test10.example.local
+
+real	0m0.086s
+user	0m0.007s
+sys	0m0.003s
+Timestamp: Thu Jan 15 11:24:47 AEDT 2026
+Query Time: 77ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test11.example.local
+
+real	0m0.096s
+user	0m0.003s
+sys	0m0.007s
+Timestamp: Thu Jan 15 11:24:47 AEDT 2026
+Query Time: 86ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test12.example.local
+
+real	0m0.083s
+user	0m0.005s
+sys	0m0.004s
+Timestamp: Thu Jan 15 11:24:47 AEDT 2026
+Query Time: 74ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test13.example.local
+
+real	0m0.099s
+user	0m0.005s
+sys	0m0.006s
+Timestamp: Thu Jan 15 11:24:48 AEDT 2026
+Query Time: 87ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test14.example.local
+
+real	0m0.085s
+user	0m0.005s
+sys	0m0.004s
+Timestamp: Thu Jan 15 11:24:48 AEDT 2026
+Query Time: 75ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test15.example.local
+
+real	0m0.092s
+user	0m0.005s
+sys	0m0.007s
+Timestamp: Thu Jan 15 11:24:48 AEDT 2026
+Query Time: 79ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test16.example.local
+
+real	0m0.085s
+user	0m0.006s
+sys	0m0.003s
+Timestamp: Thu Jan 15 11:24:48 AEDT 2026
+Query Time: 75ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test17.example.local
+
+real	0m0.093s
+user	0m0.007s
+sys	0m0.004s
+Timestamp: Thu Jan 15 11:24:48 AEDT 2026
+Query Time: 80ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test18.example.local
+
+real	0m0.092s
+user	0m0.005s
+sys	0m0.004s
+Timestamp: Thu Jan 15 11:24:48 AEDT 2026
+Query Time: 81ms
+Server: 127.0.0.1#53
+Status: NOERROR
+test19.example.local
+
+real	0m0.097s
+user	0m0.005s
+sys	0m0.005s
+Timestamp: Thu Jan 15 11:24:48 AEDT 2026
+Query Time: 87ms
+Server: 127.0.0.1#53
+Status: NOERROR
+

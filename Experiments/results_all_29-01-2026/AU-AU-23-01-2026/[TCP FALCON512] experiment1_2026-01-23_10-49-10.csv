@@ -1,0 +1,24 @@
+algorithm,strategy,delay,rate,label
+FALCON512,SD,na,na,
+Domain,Timestamp,Resolver,Status,Query Time
+test.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,61
+test0.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,65
+test1.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,30
+test2.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,31
+test3.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,31
+test4.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,31
+test5.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,34
+test6.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,35
+test7.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,31
+test8.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,34
+test9.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,32
+test10.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,27
+test11.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,34
+test12.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,34
+test13.example.local,Fri Jan 23 10:49:20 AEDT 2026,15.134.173.185#53,NOERROR,30
+test14.example.local,Fri Jan 23 10:49:21 AEDT 2026,15.134.173.185#53,NOERROR,33
+test15.example.local,Fri Jan 23 10:49:21 AEDT 2026,15.134.173.185#53,NOERROR,41
+test16.example.local,Fri Jan 23 10:49:21 AEDT 2026,15.134.173.185#53,NOERROR,31
+test17.example.local,Fri Jan 23 10:49:21 AEDT 2026,15.134.173.185#53,NOERROR,31
+test18.example.local,Fri Jan 23 10:49:21 AEDT 2026,15.134.173.185#53,NOERROR,29
+test19.example.local,Fri Jan 23 10:49:21 AEDT 2026,15.134.173.185#53,NOERROR,33

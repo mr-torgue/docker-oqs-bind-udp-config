@@ -1,0 +1,193 @@
+Algorithm is being used: FALCON512
+Fragmentation strategy: TCP
+Delay: NA
+Rate: Na
+
+real	0m1.298s
+user	0m0.005s
+sys	0m0.004s
+Timestamp: Thu Jan 15 14:57:36 AEDT 2026
+Query Time: 1288ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test0.example.local
+
+real	0m0.682s
+user	0m0.007s
+sys	0m0.001s
+Timestamp: Thu Jan 15 14:57:36 AEDT 2026
+Query Time: 674ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test1.example.local
+
+real	0m0.683s
+user	0m0.005s
+sys	0m0.004s
+Timestamp: Thu Jan 15 14:57:37 AEDT 2026
+Query Time: 674ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test2.example.local
+
+real	0m0.689s
+user	0m0.006s
+sys	0m0.003s
+Timestamp: Thu Jan 15 14:57:38 AEDT 2026
+Query Time: 679ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test3.example.local
+
+real	0m0.681s
+user	0m0.003s
+sys	0m0.005s
+Timestamp: Thu Jan 15 14:57:38 AEDT 2026
+Query Time: 672ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test4.example.local
+
+real	0m0.683s
+user	0m0.006s
+sys	0m0.002s
+Timestamp: Thu Jan 15 14:57:39 AEDT 2026
+Query Time: 674ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test5.example.local
+
+real	0m0.679s
+user	0m0.006s
+sys	0m0.003s
+Timestamp: Thu Jan 15 14:57:40 AEDT 2026
+Query Time: 670ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test6.example.local
+
+real	0m0.690s
+user	0m0.004s
+sys	0m0.004s
+Timestamp: Thu Jan 15 14:57:41 AEDT 2026
+Query Time: 681ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test7.example.local
+
+real	0m0.682s
+user	0m0.005s
+sys	0m0.004s
+Timestamp: Thu Jan 15 14:57:41 AEDT 2026
+Query Time: 672ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test8.example.local
+
+real	0m0.681s
+user	0m0.005s
+sys	0m0.003s
+Timestamp: Thu Jan 15 14:57:42 AEDT 2026
+Query Time: 672ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test9.example.local
+
+real	0m0.688s
+user	0m0.004s
+sys	0m0.005s
+Timestamp: Thu Jan 15 14:57:43 AEDT 2026
+Query Time: 678ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test10.example.local
+
+real	0m0.680s
+user	0m0.004s
+sys	0m0.004s
+Timestamp: Thu Jan 15 14:57:43 AEDT 2026
+Query Time: 670ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test11.example.local
+
+real	0m0.680s
+user	0m0.004s
+sys	0m0.005s
+Timestamp: Thu Jan 15 14:57:44 AEDT 2026
+Query Time: 671ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test12.example.local
+
+real	0m0.686s
+user	0m0.006s
+sys	0m0.003s
+Timestamp: Thu Jan 15 14:57:45 AEDT 2026
+Query Time: 677ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test13.example.local
+
+real	0m0.684s
+user	0m0.006s
+sys	0m0.004s
+Timestamp: Thu Jan 15 14:57:45 AEDT 2026
+Query Time: 673ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test14.example.local
+
+real	0m0.689s
+user	0m0.005s
+sys	0m0.003s
+Timestamp: Thu Jan 15 14:57:46 AEDT 2026
+Query Time: 680ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test15.example.local
+
+real	0m0.689s
+user	0m0.005s
+sys	0m0.004s
+Timestamp: Thu Jan 15 14:57:47 AEDT 2026
+Query Time: 680ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test16.example.local
+
+real	0m0.683s
+user	0m0.002s
+sys	0m0.006s
+Timestamp: Thu Jan 15 14:57:47 AEDT 2026
+Query Time: 674ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test17.example.local
+
+real	0m0.678s
+user	0m0.006s
+sys	0m0.003s
+Timestamp: Thu Jan 15 14:57:48 AEDT 2026
+Query Time: 668ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test18.example.local
+
+real	0m0.681s
+user	0m0.006s
+sys	0m0.003s
+Timestamp: Thu Jan 15 14:57:49 AEDT 2026
+Query Time: 671ms
+Server: 15.134.173.185#53
+Status: NOERROR
+test19.example.local
+
+real	0m0.682s
+user	0m0.003s
+sys	0m0.005s
+Timestamp: Thu Jan 15 14:57:49 AEDT 2026
+Query Time: 673ms
+Server: 15.134.173.185#53
+Status: NOERROR
+

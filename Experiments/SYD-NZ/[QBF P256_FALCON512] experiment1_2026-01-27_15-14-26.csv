@@ -1,0 +1,26 @@
+algorithm: P256_FALCON512,strategy: QBF,delay: na,rate: na,
+Domain,Timestamp,Resolver,Status,Query Time
+test.example.local,Tue Jan 27 15:14:35 AEDT 2026,15.134.173.185#53,NOERROR,168
+test0.example.local,Tue Jan 27 15:14:35 AEDT 2026,15.134.173.185#53,NOERROR,82
+test1.example.local,Tue Jan 27 15:14:35 AEDT 2026,15.134.173.185#53,NOERROR,85
+test2.example.local,Tue Jan 27 15:14:35 AEDT 2026,15.134.173.185#53,NOERROR,87
+test3.example.local,Tue Jan 27 15:14:36 AEDT 2026,15.134.173.185#53,NOERROR,87
+test4.example.local,Tue Jan 27 15:14:36 AEDT 2026,15.134.173.185#53,NOERROR,82
+test5.example.local,Tue Jan 27 15:14:36 AEDT 2026,15.134.173.185#53,NOERROR,84
+test6.example.local,Tue Jan 27 15:14:36 AEDT 2026,15.134.173.185#53,NOERROR,78
+test7.example.local,Tue Jan 27 15:14:36 AEDT 2026,15.134.173.185#53,NOERROR,75
+test8.example.local,Tue Jan 27 15:14:36 AEDT 2026,15.134.173.185#53,NOERROR,84
+test9.example.local,Tue Jan 27 15:14:36 AEDT 2026,15.134.173.185#53,NOERROR,79
+test10.example.local,Tue Jan 27 15:14:36 AEDT 2026,15.134.173.185#53,NOERROR,85
+test11.example.local,Tue Jan 27 15:14:36 AEDT 2026,15.134.173.185#53,NOERROR,82
+test12.example.local,Tue Jan 27 15:14:36 AEDT 2026,15.134.173.185#53,NOERROR,81
+test13.example.local,Tue Jan 27 15:14:36 AEDT 2026,15.134.173.185#53,NOERROR,81
+test14.example.local,Tue Jan 27 15:14:37 AEDT 2026,15.134.173.185#53,NOERROR,83
+test15.example.local,Tue Jan 27 15:14:37 AEDT 2026,15.134.173.185#53,NOERROR,87
+test16.example.local,Tue Jan 27 15:14:37 AEDT 2026,15.134.173.185#53,NOERROR,80
+test17.example.local,Tue Jan 27 15:14:37 AEDT 2026,15.134.173.185#53,NOERROR,83
+test18.example.local,Tue Jan 27 15:14:37 AEDT 2026,15.134.173.185#53,NOERROR,77
+test19.example.local,Tue Jan 27 15:14:37 AEDT 2026,15.134.173.185#53,NOERROR,85
+,,,SUM,1647
+,,,AVG,82.35
+,,,STD,3.36037278633754

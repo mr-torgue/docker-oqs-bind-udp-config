@@ -38,7 +38,11 @@ def csv_to_df_aws(csv_file, skip_first=False):
         df = pd.read_csv(csv_file, skiprows=2)
         df = df.assign(strategy="%s" % (metadata["strategy"]))
         df = df.assign(algorithm="%s" % (metadata["algorithm"]))
-        df = df.assign(group="%s-%s-%s" % (metadata["label"], metadata["strategy"], metadata["algorithm"]))
+        if(metadata["label"] != ""):
+            df = df.assign(group="%s-%s-%s" % (metadata["label"], metadata["strategy"], metadata["algorithm"]))
+        else:
+            df = df.assign(group="%s-%s" % (metadata["strategy"], metadata["algorithm"]))
+        df = df[df["Domain"] != "test.example.local"] # dirty fix, does not work once the domain changes and assumes that test.example is always used to get DNSKEYs in cache
         return {"df": df, "label": metadata["label"] }
     except Exception as e:
         print(f"An error occurred: {e}")
@@ -55,6 +59,7 @@ def csv_to_df_ripe_atlas(csv_file, skip_first=False):
     df = pd.read_csv(csv_file)
     df["group"] = df.apply(lambda row: f"{row['label']}-{row['strategy']}-{row['algorithm']}", axis=1)
     df = df.rename(columns={'result.rt': 'Query Time'})
+    df = df[df["qname"] != "test.example.local"] # dirty fix, does not work once the domain changes and assumes that test.example is always used to get DNSKEYs in cache
     return {"df": df}
 '''
 Converts all CSV files in a folder to an array of dataframes
@@ -88,20 +93,21 @@ def boxplots(df):
     sns.set(style="whitegrid")
 
     # Create the figure and axis
-    plt.figure(figsize=(20, 12))
+    plt.figure(figsize=(12, 8))
 
     # Generate boxplots
     sns.boxplot(x='group', y='Query Time', data=df, palette='Set2', native_scale=True)
 
     # Customize the plot
-    plt.title('Sequence of Boxplots by Group', fontsize=20, fontweight='bold')
-    plt.xlabel('Group', fontsize=18, fontweight='bold')
-    plt.ylabel('ms', fontsize=18, fontweight='bold')
-    plt.xticks(fontsize=14, fontweight='bold')
-    plt.yticks(fontsize=14, fontweight='bold')
+    #plt.title('Sequence of Boxplots by Group', fontsize=20, fontweight='bold')
+    plt.xlabel('Group', fontsize=24, fontweight='bold')
+    plt.ylabel('ms', fontsize=24, fontweight='bold')
+    plt.xticks(fontsize=20, fontweight='bold', rotation=20)
+    plt.yticks(fontsize=20, fontweight='bold')
 
     # Save the plot to file
     plt.savefig('boxplot.png', dpi=300, bbox_inches='tight')
+    plt.savefig('boxplot.pdf', format="pdf", bbox_inches='tight')
 
     # Show the plot
     plt.show()

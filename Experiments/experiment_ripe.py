@@ -231,8 +231,8 @@ def run_experiment(nr_sources, nr_queries, resolver, domain, description, label,
         print("Success! Saving %d ids %s to CSV!" % (len(ids), ids))
         counter = 0
         while True and counter < 12:
-            print("Waiting for 10 seconds for results to come in...")
-            sleep(10) # not great but should work
+            print("Waiting for 30 seconds for results to come in...")
+            sleep(30) # not great but should work
             (df_measurements, df_results) = get_results_with_metadata(ids, label, algorithm, strategy)
             if df_measurements is not None and df_results is not None:
                 timestamp = pd.Timestamp.now().strftime("%Y-%m-%d_%H-%M-%S")

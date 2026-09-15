@@ -1,0 +1,798 @@
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 36543
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 846f5457bd69c8530100000069b14e99c5172fa18477b252 (good)
+;; QUESTION SECTION:
+;test.example.local.		IN	A
+
+;; ANSWER SECTION:
+test.example.local.	604800	IN	A	42.42.42.42
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 75 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 125
+
+
+real	0m0.086s
+user	0m0.005s
+sys	0m0.005s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 75ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test0.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 23917
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 889390cebe0268170100000069b14e99586b161d524fa533 (good)
+;; QUESTION SECTION:
+;test0.example.local.		IN	A
+
+;; ANSWER SECTION:
+test0.example.local.	604800	IN	A	42.42.42.0
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 126
+
+
+real	0m0.012s
+user	0m0.004s
+sys	0m0.004s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 4ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test1.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 21387
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 1bb7aa63dabe46ad0100000069b14e998eeb5253ba613b09 (good)
+;; QUESTION SECTION:
+;test1.example.local.		IN	A
+
+;; ANSWER SECTION:
+test1.example.local.	604800	IN	A	42.42.42.1
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 13 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 126
+
+
+real	0m0.023s
+user	0m0.007s
+sys	0m0.001s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 13ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test2.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 30158
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 910c4e5f5f49e1690100000069b14e99c86369bfd49f0e30 (good)
+;; QUESTION SECTION:
+;test2.example.local.		IN	A
+
+;; ANSWER SECTION:
+test2.example.local.	604800	IN	A	42.42.42.2
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 126
+
+
+real	0m0.015s
+user	0m0.006s
+sys	0m0.003s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 4ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test3.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 27648
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 7a48f86ec91897500100000069b14e9943d10df5773d52ca (good)
+;; QUESTION SECTION:
+;test3.example.local.		IN	A
+
+;; ANSWER SECTION:
+test3.example.local.	604800	IN	A	42.42.42.3
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 2 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 126
+
+
+real	0m0.012s
+user	0m0.005s
+sys	0m0.004s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 2ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test4.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 29999
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: e50fe98fc2e2bd0d0100000069b14e99a378ab1ced08e6bf (good)
+;; QUESTION SECTION:
+;test4.example.local.		IN	A
+
+;; ANSWER SECTION:
+test4.example.local.	604800	IN	A	42.42.42.4
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 2 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 126
+
+
+real	0m0.011s
+user	0m0.003s
+sys	0m0.004s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 2ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test5.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 20490
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: f0af0b32db381e2b0100000069b14e998704db22550a8cbb (good)
+;; QUESTION SECTION:
+;test5.example.local.		IN	A
+
+;; ANSWER SECTION:
+test5.example.local.	604800	IN	A	42.42.42.5
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 3 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 126
+
+
+real	0m0.012s
+user	0m0.004s
+sys	0m0.003s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 3ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test6.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 54519
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 9bfe8a43abc3cec30100000069b14e9987e2dee07b77f822 (good)
+;; QUESTION SECTION:
+;test6.example.local.		IN	A
+
+;; ANSWER SECTION:
+test6.example.local.	604800	IN	A	42.42.42.6
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 2 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 126
+
+
+real	0m0.012s
+user	0m0.004s
+sys	0m0.003s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 2ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test7.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 16563
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 2f1459630dcf68b80100000069b14e99664bb2e7d1313cd7 (good)
+;; QUESTION SECTION:
+;test7.example.local.		IN	A
+
+;; ANSWER SECTION:
+test7.example.local.	604800	IN	A	42.42.42.7
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 11 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 126
+
+
+real	0m0.020s
+user	0m0.004s
+sys	0m0.003s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 11ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test8.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 55477
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 54dba37dc84259310100000069b14e994683328a2ee546c2 (good)
+;; QUESTION SECTION:
+;test8.example.local.		IN	A
+
+;; ANSWER SECTION:
+test8.example.local.	604800	IN	A	42.42.42.8
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 3 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 126
+
+
+real	0m0.011s
+user	0m0.006s
+sys	0m0.002s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 3ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test9.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 32338
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 9268aeabf0a8c5400100000069b14e994f6262b21ef250ba (good)
+;; QUESTION SECTION:
+;test9.example.local.		IN	A
+
+;; ANSWER SECTION:
+test9.example.local.	604800	IN	A	42.42.42.9
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 2 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 126
+
+
+real	0m0.011s
+user	0m0.005s
+sys	0m0.003s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 2ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test10.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 40476
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 07258fcc2dc73fb10100000069b14e9955cdf58695af1fd3 (good)
+;; QUESTION SECTION:
+;test10.example.local.		IN	A
+
+;; ANSWER SECTION:
+test10.example.local.	604800	IN	A	42.42.42.10
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 127
+
+
+real	0m0.012s
+user	0m0.002s
+sys	0m0.005s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 4ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test11.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 25960
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 2729a71fbd9d8c890100000069b14e994718da058f478d94 (good)
+;; QUESTION SECTION:
+;test11.example.local.		IN	A
+
+;; ANSWER SECTION:
+test11.example.local.	604800	IN	A	42.42.42.11
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 127
+
+
+real	0m0.011s
+user	0m0.003s
+sys	0m0.005s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 4ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test12.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 4862
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 2afd352bc1a72cbb0100000069b14e9924f9868c68d13fc8 (good)
+;; QUESTION SECTION:
+;test12.example.local.		IN	A
+
+;; ANSWER SECTION:
+test12.example.local.	604800	IN	A	42.42.42.12
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 2 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 127
+
+
+real	0m0.009s
+user	0m0.004s
+sys	0m0.003s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 2ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test13.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 30760
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 22d9f9fbb6c9902f0100000069b14e99086ab28da9a7a263 (good)
+;; QUESTION SECTION:
+;test13.example.local.		IN	A
+
+;; ANSWER SECTION:
+test13.example.local.	604800	IN	A	42.42.42.13
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 2 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 127
+
+
+real	0m0.013s
+user	0m0.004s
+sys	0m0.003s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 2ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test14.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 49002
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 95514adf8759eb9a0100000069b14e9987dfd451e1dfec77 (good)
+;; QUESTION SECTION:
+;test14.example.local.		IN	A
+
+;; ANSWER SECTION:
+test14.example.local.	604800	IN	A	42.42.42.14
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 6 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 127
+
+
+real	0m0.016s
+user	0m0.002s
+sys	0m0.006s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 6ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test15.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 46954
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 7e3f6bdaa53b5a6a0100000069b14e998ecaf769b94ddb51 (good)
+;; QUESTION SECTION:
+;test15.example.local.		IN	A
+
+;; ANSWER SECTION:
+test15.example.local.	604800	IN	A	42.42.42.15
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 4 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 127
+
+
+real	0m0.011s
+user	0m0.003s
+sys	0m0.005s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 4ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test16.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 6195
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 4c8ce14db2ffad580100000069b14e99a89b66a6022c6e67 (good)
+;; QUESTION SECTION:
+;test16.example.local.		IN	A
+
+;; ANSWER SECTION:
+test16.example.local.	604800	IN	A	42.42.42.16
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 5 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 127
+
+
+real	0m0.013s
+user	0m0.004s
+sys	0m0.003s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 5ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test17.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 271
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 88ad95c8161fd8c50100000069b14e99fd4cb2e797faa83e (good)
+;; QUESTION SECTION:
+;test17.example.local.		IN	A
+
+;; ANSWER SECTION:
+test17.example.local.	604800	IN	A	42.42.42.17
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 5 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 127
+
+
+real	0m0.014s
+user	0m0.004s
+sys	0m0.004s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 5ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test18.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 24331
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: c970bc070622f7ee0100000069b14e9976c9607ed8663a66 (good)
+;; QUESTION SECTION:
+;test18.example.local.		IN	A
+
+;; ANSWER SECTION:
+test18.example.local.	604800	IN	A	42.42.42.18
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 2 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 127
+
+
+real	0m0.011s
+user	0m0.005s
+sys	0m0.003s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 2ms
+Server: 127.0.0.1#4053
+Status: NOERROR
+
+; <<>> DiG 9.19.17 <<>> @localhost -p 4053 +timeout +tries test19.example.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 7662
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: c8d958102d2943900100000069b14e99c8515701c0266dce (good)
+;; QUESTION SECTION:
+;test19.example.local.		IN	A
+
+;; ANSWER SECTION:
+test19.example.local.	604800	IN	A	42.42.42.19
+
+;; AUTHORITY SECTION:
+example.local.		604800	IN	NS	ns1.example.local.
+
+;; ADDITIONAL SECTION:
+ns1.example.local.	604800	IN	A	172.20.0.4
+
+;; Query time: 3 msec
+;; SERVER: 127.0.0.1#4053(localhost) (UDP)
+;; WHEN: Wed Mar 11 22:14:33 AEDT 2026
+;; MSG SIZE  rcvd: 127
+
+
+real	0m0.010s
+user	0m0.003s
+sys	0m0.004s
+Timestamp: Wed Mar 11 22:14:33 AEDT 2026
+Query Time: 3ms
+Server: 127.0.0.1#4053
+Status: NOERROR

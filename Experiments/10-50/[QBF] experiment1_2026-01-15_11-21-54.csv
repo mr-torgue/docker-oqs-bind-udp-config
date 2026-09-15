@@ -1,0 +1,26 @@
+algorithm: FALCON512,strategy: QBF,delay: 10,rate: 50,
+Domain,Timestamp,Resolver,Status,Query Time
+test.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,293
+test0.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,59
+test1.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,54
+test2.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,58
+test3.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,57
+test4.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,59
+test5.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,54
+test6.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,55
+test7.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,54
+test8.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,59
+test9.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,59
+test10.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,58
+test11.example.local,Thu Jan 15 11:22:05 AEDT 2026,127.0.0.1#53,NOERROR,56
+test12.example.local,Thu Jan 15 11:22:06 AEDT 2026,127.0.0.1#53,NOERROR,56
+test13.example.local,Thu Jan 15 11:22:06 AEDT 2026,127.0.0.1#53,NOERROR,58
+test14.example.local,Thu Jan 15 11:22:06 AEDT 2026,127.0.0.1#53,NOERROR,57
+test15.example.local,Thu Jan 15 11:22:06 AEDT 2026,127.0.0.1#53,NOERROR,83
+test16.example.local,Thu Jan 15 11:22:06 AEDT 2026,127.0.0.1#53,NOERROR,61
+test17.example.local,Thu Jan 15 11:22:06 AEDT 2026,127.0.0.1#53,NOERROR,55
+test18.example.local,Thu Jan 15 11:22:06 AEDT 2026,127.0.0.1#53,NOERROR,58
+test19.example.local,Thu Jan 15 11:22:06 AEDT 2026,127.0.0.1#53,NOERROR,56
+,,,,1166
+,,,,58.3
+,,,,6.13960396459782
