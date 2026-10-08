@@ -8,7 +8,7 @@ $TTL	604800
 ; name servers - NS records
 @		IN		NS		ns1.test.
 ; name servers - A records
-ns1		IN		A		52.63.60.206
+ns1.test.		IN		A		52.63.60.206
 
 example.test.	IN	NS	ns1.example.test.
 
