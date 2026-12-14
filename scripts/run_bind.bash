@@ -1,13 +1,40 @@
-#! /bin/bash
-: '
-restarts bind without making changes to the configuration
-'
+#!/usr/bin/env bash
+#
+# run_bind.sh - (re)starts BIND (named) without making changes to the configuration
+#
+# Usage: run_bind.sh [-d] [-b]
+#   -d   debug mode: run named under gdb with -d 10 (always in the foreground)
+#   -b   run named in the background (as a daemon) instead of the foreground
+#   -h   show this help
+#
+# Foreground mode runs "named -g -d 3": named stays attached to this terminal and
+# logs to stderr. Stop it with Ctrl+C. Background mode runs "named -d 3", which
+# detaches and logs according to named.conf.
 
-if [ "$#" -ne 1 ]; then
-    echo "Usage: $0 <DEBUG>" >&2
+usage() {
+    sed -n '3,13p' "$0" | sed 's/^# \{0,1\}//'
+}
+
+DEBUG=false
+BACKGROUND=false
+while getopts ":dbh" opt; do
+    case $opt in
+        d) DEBUG=true ;;
+        b) BACKGROUND=true ;;
+        h) usage; exit 0 ;;
+        \?) echo "Error: unknown option -$OPTARG" >&2; usage >&2; exit 1 ;;
+    esac
+done
+shift $((OPTIND - 1))
+if [ "$#" -ne 0 ]; then
+    echo "Error: unexpected argument '$1'" >&2
+    usage >&2
     exit 1
 fi
-DEBUG=$1
+if [ "$DEBUG" = true ] && [ "$BACKGROUND" = true ]; then
+    echo "Error: debug mode runs named under gdb and cannot be combined with -b" >&2
+    exit 1
+fi
 
 # print information before running
 version_file=/OQS-bind/VERSION
@@ -25,12 +52,21 @@ if [[ -f $namedconf_file ]]; then
 fi
 echo "udp fragmentation: $udp_mode"
 
+if [ "$DEBUG" = true ]; then
+    run_mode="debug (gdb, foreground, -d 10)"
+elif [ "$BACKGROUND" = true ]; then
+    run_mode="background (-d 3)"
+else
+    run_mode="foreground (-g -d 3)"
+fi
+echo "run mode: $run_mode"
+
 dir=/usr/local/etc/bind/zones/
 echo -e "---------------------------"
 echo -e "|     Available Keys      |"
 echo -e "---------------------------"
 while read -r file; do
-    FILE_ALG=$(sed -n '2p' "$file" | awk -F'[()]' '{print $2}') 
+    FILE_ALG=$(sed -n '2p' "$file" | awk -F'[()]' '{print $2}')
     # check if key file exists
     key_file="${file%.private}.key"
     if [ ! -f "$key_file" ]; then
@@ -51,18 +87,43 @@ done < <(find "$dir" -type f -name "K*.private")
 echo -e "---------------------------"
 read -p "do you want to run bind with these settings? (Y/N): " choice
 
-# Check the user's input
-if [[ "$choice" =~ ^[Yy]$ ]]; then
-    pkill named
-    pkill tcpdump
-    if [ "$DEBUG" = "true" ]; then
-        echo "DEBUG MODE"
-        tcpdump -i any 'port 53 and (udp or tcp)' -w capture.pcap &
-        gdb --batch -ex "run" -ex "bt" -ex "quit" --args named -g -d 10
-    else
-        named -d 3
-    fi
-else
+if [[ ! "$choice" =~ ^[Yy]$ ]]; then
     echo "aborting..."
     exit 1
+fi
+
+# stop a running named and wait (up to 10 s) until it has really exited,
+# so the new instance can bind to port 53
+if pgrep -x named >/dev/null; then
+    echo "stopping running named (PID $(pgrep -x named | tr '\n' ' '))..."
+    pkill -x named
+    for _ in $(seq 100); do
+        pgrep -x named >/dev/null || break
+        sleep 0.1
+    done
+    if pgrep -x named >/dev/null; then
+        echo "Error: named is still running after 10 s" >&2
+        exit 1
+    fi
+fi
+
+if [ "$DEBUG" = true ]; then
+    echo "DEBUG MODE"
+    gdb --batch -ex "run" -ex "bt" -ex "quit" --args named -g -d 10
+elif [ "$BACKGROUND" = true ]; then
+    if ! named -d 3; then
+        echo "Error: named failed to start" >&2
+        exit 1
+    fi
+    sleep 1
+    pid=$(pgrep -o -x named)
+    if [ -z "$pid" ]; then
+        echo "Error: named exited right after starting (check its log)" >&2
+        exit 1
+    fi
+    echo "named running in the background, PID $pid"
+else
+    # exec replaces this script with named, so named keeps this script's PID
+    echo "named running in the foreground, PID $$ (Ctrl+C to stop)"
+    exec named -g -d 3
 fi
