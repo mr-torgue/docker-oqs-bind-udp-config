@@ -27,8 +27,8 @@ ORIGINAL_DIR=$(pwd)
 cd /usr/local/etc/bind/zones
 rm -rf *.key
 rm -rf *.private
-dnssec-keygen -a $ALG -n ZONE local
-dnssec-keygen -a $ALG -n ZONE -f KSK local
+dnssec-keygen -a $ALG -n ZONE test
+dnssec-keygen -a $ALG -n ZONE -f KSK test
 cd "$ORIGINAL_DIR"
 
 # add DS record from example.test.
@@ -45,7 +45,7 @@ then
 fi
 # sign the zone and export DS record
 cd /usr/local/etc/bind/zones/
-dnssec-signzone -o local -N INCREMENT -t -S -K /usr/local/etc/bind/zones db.test
+dnssec-signzone -o test -N INCREMENT -t -S -K /usr/local/etc/bind/zones db.test
 cd "$ORIGINAL_DIR"
 
 # print some info
